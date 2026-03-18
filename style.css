@@ -1,0 +1,135 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:wght@200;400;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+  font-family: "Poppins", sans-serif;
+  color: var(--Grey-500);
+}
+
+:root {
+  --red: hsl(0, 78%, 62%);
+  --Cyan: hsl(180, 62%, 55%);
+  --Orange: hsl(34, 97%, 64%);
+  --Blue: hsl(212, 86%, 64%);
+  --Grey-500: hsl(234, 12%, 34%);
+  --Grey-400: hsl(212, 6%, 44%);
+  --white: hsl(0, 0%, 100%);
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background-color: var(--white);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  padding: 100px;
+}
+.description {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+h1 {
+  font-size: 2.5em;
+}
+h2 {
+  font-size: 1.25em;
+}
+.slimmer {
+  font-weight: 200;
+}
+.description p {
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 16px;
+}
+.wider {
+  font-weight: 600;
+}
+.base {
+  font-weight: 400;
+  color: var(--Grey-400);
+  padding: 10px 0 20px 0;
+}
+.wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  align-items: center;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(4, auto);
+  grid-gap: 30px;
+  padding: 0 20px;
+}
+
+/* Mobile devices: single column layout */
+@media (max-width: 768px) {
+  .container {
+    padding: 50px;
+  }
+  .description {
+    text-align: center;
+  }
+  .wrapper {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+  .card {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+.card {
+  padding: 30px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0px 15px 20px -10px var(--Grey-400);
+}
+
+.pic {
+  align-self: flex-end;
+  justify-content: flex-end;
+}
+
+img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+}
+.a {
+  border-top: solid 5px var(--Cyan);
+  grid-column: 1/2;
+  grid-row: 2/4;
+}
+.b {
+  border-top: solid 5px var(--red);
+  grid-column: 2/3;
+  grid-row: 1/3;
+}
+.c {
+  border-top: solid 5px var(--Orange);
+  grid-column: 2/3;
+  grid-row: 3/5;
+}
+.d {
+  border-top: solid 5px var(--Blue);
+  grid-column: 3/4;
+  grid-row: 2/4;
+}
