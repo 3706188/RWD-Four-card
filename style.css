@@ -3,6 +3,7 @@
 * {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
   font-size: 15px;
   font-family: "Poppins", sans-serif;
   color: var(--Grey-500);
@@ -25,7 +26,7 @@ body {
   align-items: center;
 }
 
-.container {
+main {
   background-color: var(--white);
   justify-content: center;
   align-items: center;
@@ -69,7 +70,7 @@ h2 {
   display: grid;
   align-items: center;
   grid-template-columns: repeat(3, 1fr);
-  grid-template-rows: repeat(4, auto);
+
   grid-gap: 30px;
   padding: 0 20px;
 }
@@ -84,7 +85,6 @@ h2 {
   }
   .wrapper {
     grid-template-columns: 1fr;
-    grid-template-rows: auto;
   }
   .card {
     grid-column: 1 !important;
@@ -95,6 +95,7 @@ h2 {
   }
 }
 .card {
+  position: relative;
   padding: 30px;
   border-radius: 5px;
   display: flex;
